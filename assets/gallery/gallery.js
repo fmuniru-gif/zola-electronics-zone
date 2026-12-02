@@ -16,7 +16,10 @@
       if(item.type==='video'){
         media=document.createElement('video');media.controls=true;media.preload='metadata';media.playsInline=true;
         media.setAttribute('aria-label',item.caption||'Zola Electronics Zone video');
-        if(safePath(item.poster))media.poster=item.poster;
+        if(safePath(item.poster)){
+          media.poster=item.poster;
+          media.preload='none';
+        }
       } else {
         media=document.createElement('img');media.loading='lazy';media.alt=item.alt||item.caption||'Shop photo';
       }
