@@ -17,7 +17,7 @@ async function startServer(ref){
     requests.push({path:name,method:req.method});
     if(req.method!=='GET'||!playable.has(name)){res.writeHead(404);return res.end('Not found');}
     if(!memo.has(name))memo.set(name,ref?execFileSync('git',['show',ref+':'+name],{cwd:root,maxBuffer:5*1024*1024}):fs.readFileSync(path.join(root,name)));
-    res.setHeader('Content-Type',name.endsWith('.html')?'text/html; charset=utf-8':name.endsWith('.js')?'application/javascript':name.endsWith('.css')?'text/css':name.endsWith('.svg')?'image/svg+xml':name.endsWith('.webp')?'image/webp':'text/plain');
+    res.setHeader('Content-Type',name.endsWith('.html')?'text/html; charset=utf-8':name.endsWith('.js')?'application/javascript':name.endsWith('.css')?'text/css':name.endsWith('.svg')?'image/svg+xml':name.endsWith('.webp')?'image/webp':name.endsWith('.mp4')?'video/mp4':'text/plain');
     res.setHeader('Cache-Control','no-store');res.end(memo.get(name));
   });
   await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));

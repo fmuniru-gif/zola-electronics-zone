@@ -39,7 +39,7 @@ test('all static links and images remain local or explicit public contact destin
       if(url.origin==='https://wa.me')assert.equal(url.pathname,'/233553486788');
       if(url.protocol==='tel:')assert.ok(['+233553486788','+233203514300'].includes(url.pathname));
       if(url.protocol==='mailto:')assert.equal(url.pathname,'zolaelectronicszone@gmail.com');
-    }else assert.ok(fs.existsSync(path.join(root,href)),href);
+    }else assert.ok(fs.existsSync(path.join(root,href.split(/[?#]/,1)[0])),href);
   }
 });
 test('public code has no operational data, storage, analytics, checkout or server submission path',()=>{

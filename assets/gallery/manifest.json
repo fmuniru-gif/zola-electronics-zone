@@ -15,6 +15,30 @@
     },
     {
       "type": "photo",
+      "src": "assets/gallery/televisions-home-appliances.webp",
+      "caption": "Televisions and home appliances outside our Tamale shop",
+      "alt": "Boxed SunnyWalk, Ailyons and Nasco televisions next to air conditioners, refrigerators and a microwave"
+    },
+    {
+      "type": "photo",
+      "src": "assets/gallery/chest-freezers-refrigerators.webp",
+      "caption": "Chest freezers and refrigerators at Zola",
+      "alt": "Boxed Nasco chest freezers and refrigerators outside the shop beside an orange standing fan"
+    },
+    {
+      "type": "photo",
+      "src": "assets/gallery/fans-kitchen-appliances.webp",
+      "caption": "Standing fans, kettles and rice cookers",
+      "alt": "Standing fan, boxed kettle and rice cookers in front of boxed refrigerators and chest freezers"
+    },
+    {
+      "type": "photo",
+      "src": "assets/gallery/refrigerators-rice-cookers.webp",
+      "caption": "Refrigeration and small kitchen appliances",
+      "alt": "Boxed Icona freezers, Nasco and Roch refrigerators, rice cookers and a kettle at the shop entrance"
+    },
+    {
+      "type": "photo",
       "src": "assets/gallery/c23a80c91db601.webp",
       "caption": "3D view of Oscar fully-automatic washing machine",
       "alt": "Photo showing the 3D view of Oscar automatic washing machine"
@@ -30,6 +54,30 @@
       "src": "assets/gallery/7c4c92459606fe.webp",
       "caption": "Open view of Oscar fully-automatic washing machine",
       "alt": "Photo showing the open view of Oscar automatic washing machine"
+    },
+    {
+      "type": "video",
+      "src": "assets/gallery/shop-walkthrough-tamale.mp4",
+      "poster": "assets/gallery/shop-walkthrough-tamale-poster.webp",
+      "caption": "A look around Zola Electronics Zone in Tamale"
+    },
+    {
+      "type": "video",
+      "src": "assets/gallery/beyond-the-price.mp4",
+      "poster": "assets/gallery/beyond-the-price-poster.webp",
+      "caption": "Beyond the Price — shopping at Zola Electronics Zone"
+    },
+    {
+      "type": "video",
+      "src": "assets/gallery/monthly-workers-special-offer.mp4",
+      "poster": "assets/gallery/monthly-workers-special-offer-poster.webp",
+      "caption": "Monthly special offer for salaried workers"
+    },
+    {
+      "type": "video",
+      "src": "assets/gallery/institutional-purchasing.mp4",
+      "poster": "assets/gallery/institutional-purchasing-poster.webp",
+      "caption": "Appliance purchases for organisations"
     }
   ]
 }
